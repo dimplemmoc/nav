@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script>
+        // function Namevi(){
+        //     document.write("<h1>vikas saini</h1>")
+        // }
+        
+    function red(){
+        val1=document.getElementById('name');
+        val1.style.color="red";
+    }
+    function green(){
+        val1=document.getElementById('name');
+        val1.style.color="green";
+    }
+    function blue(){
+        val1=document.getElementById('name');
+        val1.style.color="blue";
+    }
+    ////////object
+        let user={
+            name:"dimple joshi",
+            age:23
+        }
+        document.write(user.name,user.age);
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="name">dimple</h1>
+    <!-- <button type="button">Submit</button> -->
+     <button onclick="red()" id="red">RED</button>
+    <!-- <button type="button" onclick="Namevi()">submit</button> -->
+   
+   <button onclick="green()" id="green">Green</button>
+  
+   <button onclick="blue()" id="blue">Blue</button>
+</body>
+<script>
+    // var1=document.getElementById("name");
+    // var1.style.color="red"
+</script>
+</html>

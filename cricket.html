@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script>
+    let a;
+    a=Math.random()*3;
+    if(a>0 && a<=1){
+        computer="bat";
+    }
+    else if(a>1 && a<=2)
+    {
+        computer="ball";
+    }
+    else if(a>2 && a<3)
+    {
+        computer="stump";
+    }
+    function Bat()
+    {
+       if("bat"===computer){
+        alert(`user=Bat computer=${computer} your match tie`);
+       }
+       else if("ball"===computer){
+        alert(`user=Bat computer=${computer} user winner`);
+       }
+       else if("stump"===computer){
+        alert(`user=Bat computer=${computer} computer winner`);
+       }
+    }
+    function Ball(){
+        if("bat"===computer){
+            alert(`user=Ball computer=${computer} computer winner`);
+        }
+        else if("ball"===computer){
+            alert(`user=Ball computer=${computer} your match tie`);
+        }
+        else if("stump"===computer){
+            alert(`user=Ball computer=${computer} user winner`);
+        }
+    }
+    function Stump(){
+        if("bat"===computer){
+            alert(`user=Stump computer=${computer} user winner`);
+        }
+        else if("ball"===computer){
+            alert(`user=Stump computer=${computer} computer winner`);
+        }
+        else if("stump"===computer){
+            alert(`user=Stump computer=${computer} your match tie`);
+        }
+    }
+</script>
+<body>
+    <h1>Bat Ball Stump Game</h1>
+    <button onclick="Bat()">Bat</button>
+    <button onclick="Ball()">Ball</button>
+    <button onclick="Stump()">Stump</button>
+</body>
+</html>
